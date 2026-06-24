@@ -1,0 +1,62 @@
+---
+/* Section savoir-faire */
+const savoirFaire = [
+  {
+    nom: "Mobilier sur mesure",
+    description: "Tables, bibliothèques, buffets… Conception et fabrication selon vos envies, en bois massif.",
+    icone: "🪑",
+  },
+  {
+    nom: "Restauration",
+    description: "Redonner vie à vos meubles anciens. Réparation, ponçage, finition dans les règles de l'art.",
+    icone: "🔧",
+  },
+  {
+    nom: "Agencement intérieur",
+    description: "Dressings, placards, cuisines sur mesure. Optimisez chaque mètre carré avec élégance.",
+    icone: "🏠",
+  },
+  {
+    nom: "Bois brut & finitions",
+    description: "Sélection d'essences nobles, teintes, vernis, huiles. Le détail fait la différence.",
+    icone: "🪵",
+  },
+  {
+    nom: "Conseil & conception",
+    description: "De l'idée au plan. Nous vous accompagnons à chaque étape de votre projet.",
+    icone: "📐",
+  },
+];
+---
+
+<section id="services" class="py-20 md:py-28 bg-white">
+  <div class="max-w-6xl mx-auto px-4" data-animate>
+    <!-- Titre de section -->
+    <div class="text-center mb-14">
+      <p class="text-gold text-sm uppercase tracking-[0.25em] mb-2 font-medium">
+        Ce que nous créons
+      </p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">
+        Savoir-faire
+      </h2>
+    </div>
+
+    <!-- Grille de cartes -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {savoirFaire.map((item) => (
+        <div class="border border-warm rounded-2xl p-6 hover:shadow-lg transition-shadow bg-cream/40">
+          <!-- Icône -->
+          <span class="text-3xl mb-4 block">{item.icone}</span>
+
+          <!-- Nom -->
+          <h3 class="font-serif text-xl font-bold mb-2">{item.nom}</h3>
+
+          <!-- Description -->
+          <p class="text-grey text-sm leading-relaxed">
+            {item.description}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

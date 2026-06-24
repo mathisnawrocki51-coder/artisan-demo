@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+/* -- Palette couleurs atelier bois -- */
+@theme {
+  --color-cream: #F5F0EB;
+  --color-warm: #E8DFD3;
+  --color-gold: #8B6F47;
+  --color-gold-dark: #6B5335;
+  --color-charcoal: #2A2520;
+  --color-charcoal-light: #4D443B;
+  --color-grey: #7A7268;
+  --color-forest: #3D5A3E;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}

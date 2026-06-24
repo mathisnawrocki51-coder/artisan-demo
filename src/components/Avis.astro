@@ -1,0 +1,64 @@
+---
+/* Section témoignages clients */
+const avis = [
+  {
+    nom: "Isabelle T.",
+    texte:
+      "Notre table de salle à manger est une vraie pièce d'exception. Le bois est magnifique, les finitions impeccables. Un travail d'artisan passionné.",
+    note: 5,
+  },
+  {
+    nom: "Marc P.",
+    texte:
+      "J'ai confié la restauration d'un buffet de famille. Le résultat est bluffant, on dirait qu'il sort de l'atelier d'origine. Merci pour ce travail minutieux.",
+    note: 5,
+  },
+  {
+    nom: "Aurélie & Nicolas G.",
+    texte:
+      "Dressing et bibliothèque sur mesure pour notre appartement. L'équipe a su optimiser chaque centimètre avec goût. On recommande les yeux fermés.",
+    note: 5,
+  },
+];
+
+// Génère les étoiles pour une note donnée
+function etoiles(note: number): string {
+  return "★".repeat(note) + "☆".repeat(5 - note);
+}
+---
+
+<section id="avis" class="py-20 md:py-28 bg-white">
+  <div class="max-w-6xl mx-auto px-4" data-animate>
+    <!-- Titre -->
+    <div class="text-center mb-14">
+      <p class="text-gold text-sm uppercase tracking-[0.25em] mb-2 font-medium">
+        Ils nous ont fait confiance
+      </p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">
+        Témoignages
+      </h2>
+    </div>
+
+    <!-- Cartes témoignages -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {avis.map((temoignage) => (
+        <div class="bg-cream/60 border border-warm rounded-2xl p-6">
+          <!-- Étoiles -->
+          <p class="text-gold text-lg mb-3 tracking-wide">
+            {etoiles(temoignage.note)}
+          </p>
+
+          <!-- Texte -->
+          <p class="text-charcoal-light text-sm leading-relaxed italic mb-4">
+            "{temoignage.texte}"
+          </p>
+
+          <!-- Nom -->
+          <p class="font-semibold text-sm text-charcoal">
+            — {temoignage.nom}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,31 @@
+---
+/* Footer simple */
+import { ADRESSE } from "../config";
+const annee = new Date().getFullYear();
+---
+
+<footer class="bg-charcoal text-white/70 py-10">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <!-- Nom de l'atelier -->
+    <p class="font-serif text-xl font-bold text-white mb-2">
+      Atelier Morel
+    </p>
+
+    <p class="text-sm mb-6">
+      {ADRESSE}
+    </p>
+
+    <!-- Liens rapides -->
+    <div class="flex justify-center gap-6 text-sm mb-6">
+      <a href="#services" class="hover:text-gold transition-colors">Savoir-faire</a>
+      <a href="#galerie" class="hover:text-gold transition-colors">Réalisations</a>
+      <a href="#avis" class="hover:text-gold transition-colors">Témoignages</a>
+      <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="text-xs text-white/40">
+      © {annee} Atelier Morel — Tous droits réservés
+    </p>
+  </div>
+</footer>

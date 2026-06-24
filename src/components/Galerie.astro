@@ -1,0 +1,55 @@
+---
+/* Galerie photo — grille responsive avec placeholders Unsplash */
+const photos = [
+  {
+    src: "https://images.unsplash.com/photo-1616464916356-3a777b2b60b1?w=600&q=80",
+    alt: "Table en bois massif fabriquée sur mesure",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1597072689227-8882273e8f6a?w=600&q=80",
+    alt: "Détail de finition bois à la main",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1564153435-4d0e8e3f7b08?w=600&q=80",
+    alt: "Atelier d'ébénisterie avec établi",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+    alt: "Meuble en bois contemporain",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1503602642458-232111445657?w=600&q=80",
+    alt: "Bibliothèque sur mesure en chêne",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1449247709967-d4461a6a6103?w=600&q=80",
+    alt: "Outils d'ébéniste traditionnels",
+  },
+];
+---
+
+<section id="galerie" class="py-20 md:py-28 bg-cream">
+  <div class="max-w-6xl mx-auto px-4" data-animate>
+    <!-- Titre -->
+    <div class="text-center mb-14">
+      <p class="text-gold text-sm uppercase tracking-[0.25em] mb-2 font-medium">
+        Nos créations
+      </p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">Réalisations</h2>
+    </div>
+
+    <!-- Grille photos -->
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+      {photos.map((photo) => (
+        <div class="overflow-hidden rounded-xl aspect-square">
+          <img
+            src={photo.src}
+            alt={photo.alt}
+            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            loading="lazy"
+          />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
